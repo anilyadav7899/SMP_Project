@@ -253,6 +253,7 @@ public static String getRecordTypeName(Id recordTypeId){
 	return '';
 }
 
+// PR + Deployment practice change 
 Public Static void sendExpiryEmail(List<SMP_Unit_Service__c>expiredServices){
 	List<EmailTemplate>templates   = [SELECT Id,Name FROM EmailTemplate WHERE DeveloperName = 'SMP_Service_Expiry_Notification' WITH SECURITY_ENFORCED LIMIT 1];
 	if(templates.isEmpty()){
