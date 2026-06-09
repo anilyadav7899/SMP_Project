@@ -21,6 +21,7 @@ for(SMP_Unit_Service__c suv :newServices){
 	if(suv.Name == Null || suv.Name == ''){
 		suv.addError('Name can not be  null or blank');
 	}
+	// check status //
 	if(suv.Status__c == Null){
 		suv.Status__c = 'Active';
 		suv.Is_Active__c = true;
